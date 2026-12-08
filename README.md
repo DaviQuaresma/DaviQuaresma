@@ -20,7 +20,8 @@ I'm also continuously expanding my technical foundations, currently exploring **
 
 ## 🎓 Education
 
-- **Postgraduate Specialization in Software Engineering** — In progress.
+- **Bachelor's Degree in Information Systems**
+- **Postgraduate Specialization in Software Engineering**
 - **Academic interests:** Computer Science, Artificial Intelligence, Algorithms, and Machine Learning.
 
 ---
